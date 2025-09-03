@@ -1,0 +1,10 @@
+function About() {
+  return (
+    <div>
+      <h1>About Us Page</h1>
+      <p>This page contains information about our company.</p>
+    </div>
+  );
+}
+
+export default About;
